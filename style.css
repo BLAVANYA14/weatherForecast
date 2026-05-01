@@ -7,6 +7,7 @@ body {
 
 /* 📱 App container */
 .app {
+    width:100%;
     max-width: 400px;
     margin: auto;
     padding: 20px;
@@ -28,8 +29,8 @@ body {
 }
 
 #temp {
-    font-size: 70px;
-    margin: 10px 0;
+    font-size: 10vw;
+   
 }
 
 /* 📊 Stats */
