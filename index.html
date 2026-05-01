@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Weather App</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="app">
+
+    <!-- 🔍 Search -->
+    <div class="search">
+        <input type="text" id="city" placeholder="Search city...">
+    </div>
+
+    <!-- 🌤️ MAIN -->
+    <div class="main">
+        <h2 id="cityName">City</h2>
+        <h1 id="temp">--°</h1>
+        <p id="desc">Condition</p>
+        <p id="feels">Feels like --°</p>
+        <p id="range">H: --°  L: --°</p>
+    </div>
+
+    <!-- 📊 STATS -->
+    <div class="stats">
+        <div>Humidity <br><span id="humidity">--%</span></div>
+        <div>Wind <br><span id="wind">-- km/h</span></div>
+        <div>Pressure <br><span id="pressure">--</span></div>
+        <div>Clouds <br><span id="rain">--%</span></div>
+    </div>
+
+    <!-- ⏱️ HOURLY -->
+    <div class="hourly" id="hourly"></div>
+
+    <!-- 📅 FORECAST -->
+    <div class="forecast" id="forecast"></div>
+<div id="errorMsg" class="error-hidden"></div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

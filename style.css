@@ -1,0 +1,108 @@
+body {
+    margin: 0;
+    font-family: 'Segoe UI', sans-serif;
+    background: linear-gradient(135deg, #6282be, #2a5298);
+    color: white;
+}
+
+/* 📱 App container */
+.app {
+    max-width: 400px;
+    margin: auto;
+    padding: 20px;
+}
+
+/* 🔍 Search */
+.search input {
+    width: 100%;
+    padding: 12px;
+    border-radius: 25px;
+    border: none;
+    outline: none;
+}
+
+/* 🌤️ Main */
+.main {
+    text-align: center;
+    margin-top: 20px;
+}
+
+#temp {
+    font-size: 70px;
+    margin: 10px 0;
+}
+
+/* 📊 Stats */
+.stats {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 20px;
+
+    background: rgba(255,255,255,0.1);
+    padding: 15px;
+    border-radius: 20px;
+}
+
+.stats div {
+    text-align: center;
+    font-size: 14px;
+}
+
+.stats span {
+    font-weight: bold;
+}
+
+/* ⏱️ Hourly */
+.hourly {
+    display: flex;
+    overflow-x: auto;
+    gap: 15px;
+    margin-top: 25px;
+}
+
+.hour-card {
+    min-width: 70px;
+    text-align: center;
+
+    background: rgba(255,255,255,0.1);
+    padding: 10px;
+    border-radius: 15px;
+}
+
+/* 📅 Forecast */
+.forecast {
+    margin-top: 25px;
+}
+
+.day-card {
+    display: flex;
+    justify-content: space-between;
+    padding: 12px;
+    margin-bottom: 10px;
+
+    background: rgba(255,255,255,0.1);
+    border-radius: 15px;
+}
+
+#errorMsg {
+    position: fixed;
+    top: 0;
+    left: 50%;
+    transform: translateX(-50%) translateY(-100%);
+    
+    background: #decccc;
+    color: rgb(14, 13, 13);
+    padding: 12px 20px;
+    border-radius: 0 0 10px 10px;
+    
+    font-size: 14px;
+    text-align: center;
+    
+    transition: transform 0.4s ease;
+    z-index: 1000;
+}
+
+/* visible state */
+#errorMsg.show {
+    transform: translateX(-50%) translateY(0);
+}
